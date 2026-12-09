@@ -1,0 +1,6 @@
+/home/linux/repo/CloudSecurityAccessManager/build/CMakeFiles/security_core.dir
+/home/linux/repo/CloudSecurityAccessManager/build/CMakeFiles/access_manager.dir
+/home/linux/repo/CloudSecurityAccessManager/build/CMakeFiles/access_control_tests.dir
+/home/linux/repo/CloudSecurityAccessManager/build/CMakeFiles/test.dir
+/home/linux/repo/CloudSecurityAccessManager/build/CMakeFiles/edit_cache.dir
+/home/linux/repo/CloudSecurityAccessManager/build/CMakeFiles/rebuild_cache.dir
