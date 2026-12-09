@@ -1,7 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"/home/linux/repo/CloudSecurityAccessManager/build/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
